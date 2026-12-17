@@ -1,0 +1,6 @@
+{
+  "name": "בית הליוואן — מודל תלת־ממדי ואטלס אדריכלי",
+  "description": "מודל תלת־ממדי אינטראקטיבי, תוכנית אדריכלית ניתנת לשינוי ומונוגרפיה היסטורית על בית הליוואן המסורתי בלבנט.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
